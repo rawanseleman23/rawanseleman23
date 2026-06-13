@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Rawan Hamed! 👋
+### 🎓 About Me
+I am an Information Technology (IT) student at the **Egyptian E-Learning University (EELU)**. I am highly passionate about expanding my knowledge and gaining hands-on experience in tech, specializing in Artificial Intelligence, Data Analysis, and Cybersecurity.
+- 🎯 **Current Focus:** Deepening my understanding of Machine Learning algorithms and Cybersecurity infrastructure.
+- 📜 **Certifications:** Proud holder of a **Cisco Networking Academy Certification** and digital badge.
+- 🧠 **Interests:** AI Development, Predictive Modeling, Data Analysis, and Network Security.
+- 💼 **Goal:** Looking for training, internship, or job opportunities to apply my technical skills and build solid field experience.
+---
+### 🛠️ Technical Skills & Certifications
 
-<!--
-**rawanseleman23/rawanseleman23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+| Category | Technologies / Tools / Credentials |
+| :--- | :--- |
+| **AI & Data Analysis** | Machine Learning (SVC, Random Forest), Python, Predictive Modeling, Data Visualization |
+| **Networking & Security** | Cisco Certified (Network Infrastructure), Fortinet |
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+### 🌐 Connect with Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com) 
+*Note: Make sure to check out my LinkedIn profile via the link on my main page!*
